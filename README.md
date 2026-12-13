@@ -2,7 +2,7 @@
 
 **AI-Enabled Delivery and PMO Leader | Agentic Development | Workforce Economics**
 
-13 years in enterprise talent, workforce planning and delivery. Today I work on PMO governance, Agile delivery, resourcing and responsible AI enablement, and I build small agent-based apps to test how AI changes the way software and delivery work gets done.
+13 years in enterprise talent, workforce planning and delivery. Today I work on Project Management, PMO governance, Agile delivery, resourcing and responsible AI enablement, and I build small agent-based apps to test how AI changes the way software and delivery work gets done.
 
 Certified ScrumMaster (CSM) | Claude Certified Architect - Foundations | Chennai, India
 
