@@ -14,7 +14,7 @@ I use an AI-assisted development life cycle: write a clear spec, let agents buil
 - [farmers-rag-buildathon](https://github.com/SriramRagz/farmers-rag-buildathon) - Tamil Nadu farmers AI assistant using RAG
 - [novatech-crewai-ecommerce-support-agent](https://github.com/SriramRagz/novatech-crewai-ecommerce-support-agent) - Multi-agent support app with CrewAI, FastAPI, Streamlit and email escalation
 - [LinkedIn-Post-Approval](https://github.com/SriramRagz/LinkedIn-Post-Approval) - n8n content workflow with human approval before anything is published
-- [hr-agent](https://github.com/SriramRagz/hr-agent) - AutoGen HR assistant (being extended for talent acquisition use cases)
+- [CrewAI_AI_Support_Command_Center](https://github.com/SriramRagz/CrewAI_AI_Support_Command_Center) - Six-agent support workflow that classifies a query, drafts, researches, reviews and refines the reply
 
 ## Tools and frameworks
 
@@ -27,4 +27,4 @@ Python, FastAPI, Streamlit, AutoGen, CrewAI, LangChain, n8n, Neo4j, FAISS, OpenA
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/sriramraghuhr)
+[LinkedIn](https://www.linkedin.com/in/sriramraghu-hr)
